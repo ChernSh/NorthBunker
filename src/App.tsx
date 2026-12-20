@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Snowfall } from './components/Snowfall';
 import { RewardModal } from './components/RewardModal';
 import { FullscreenCinematic } from './components/FullscreenCinematic';
